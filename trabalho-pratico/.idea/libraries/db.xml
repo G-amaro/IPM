@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="db">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/backend/db.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
